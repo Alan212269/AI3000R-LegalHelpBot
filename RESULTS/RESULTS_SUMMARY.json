@@ -1,0 +1,18 @@
+{
+  "dataset": {
+    "n_total": 120,
+    "classes": {
+      "Tenancy": 40,
+      "Employment": 40,
+      "ConsumerRights": 40
+    },
+    "train_size": 96,
+    "test_size": 24
+  },
+  "evaluation": {
+    "accuracy_test": 1.0,
+    "f1_macro_test": 1.0,
+    "cv_f1_macro_mean": 0.9916339869281046,
+    "cv_f1_macro_std": 0.016732026143790834
+  }
+}
